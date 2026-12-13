@@ -1,0 +1,12 @@
+.title-container {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-align: center;
+
+  .title {
+    margin-bottom: 10px;
+    font-family: "Baltime";
+    font-size: 3em;
+  }
+}

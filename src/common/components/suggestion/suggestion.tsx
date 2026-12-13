@@ -9,7 +9,7 @@ const Suggestion = () => {
         <Flex vertical gap="medium" align="center">
           <Text>
             <div>
-              Have your own "in a nutshell" conclusions from your profession?
+              Having your own "in a nutshell" conclusions from your profession?
             </div>
             <div>Please write to me so that we can together add them here:</div>
           </Text>

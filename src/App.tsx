@@ -11,7 +11,9 @@ import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
 function App() {
   return (
     <Layout>
-      <Header>
+      <Header
+        style={{ height: "auto", lineHeight: "normal", padding: "20px 50px" }}
+      >
         <Navbar />
       </Header>
       <Content style={{ padding: "30px 50px" }}>

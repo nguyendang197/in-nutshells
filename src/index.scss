@@ -5,6 +5,11 @@
 @use "./features/emotional-peace/components/emotional-peace.scss";
 @use "./features/not-found/components/not-found.scss";
 
+@font-face {
+  font-family: "Baltime";
+  src: url("./assets/fonts/baltime/Baltime.ttf");
+}
+
 html {
   height: 100vh;
 }
