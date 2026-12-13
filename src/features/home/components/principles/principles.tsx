@@ -47,6 +47,7 @@ const Principles = () => {
       <Modal
         title={'Having your own "in a nutshell"?'}
         closable={{ "aria-label": "Close button" }}
+        mask={{ closable: false }}
         open={isEmailModalOpen}
         onCancel={hideEmailModal}
         footer={null}
