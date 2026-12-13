@@ -28,7 +28,7 @@ const Principles = () => {
           title="Principles"
           extra={
             <Button type="primary" onClick={showEmailModal}>
-              Having your own "in a nutshell" from your profession?
+              Having your own "in a nutshell"?
             </Button>
           }
         >
@@ -45,7 +45,7 @@ const Principles = () => {
       </Space>
 
       <Modal
-        title={'Having your own "in a nutshell" from your profession?'}
+        title={'Having your own "in a nutshell"?'}
         closable={{ "aria-label": "Close button" }}
         open={isEmailModalOpen}
         onCancel={hideEmailModal}
