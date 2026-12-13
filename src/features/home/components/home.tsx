@@ -1,7 +1,6 @@
 import { Outlet, useLocation, useNavigate } from "react-router";
 import { Principles } from "./principles/principles";
 import { Flex, Segmented } from "antd";
-import { Suggestion } from "../../../common/components/suggestion/suggestion";
 
 interface SegmentedOption {
   label: string;

@@ -5,7 +5,6 @@ import { Home } from "./features/home/components/home";
 import { Learning } from "./features/learning/components/learning";
 import { EmotionalPeace } from "./features/emotional-peace/components/emotional-peace";
 import { FullstackApplication } from "./features/fullstack-application/components/fullstack-application";
-import { Suggestion } from "./common/components/suggestion/suggestion";
 import { NotFound } from "./features/not-found/components/not-found";
 import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
 
@@ -25,15 +24,16 @@ function App() {
               <Route index element={<Navigate to="learning" />} />
               <Route path="learning" element={<Learning />} />
               <Route path="emotional-peace" element={<EmotionalPeace />} />
-              <Route path="fullstack-application" element={<FullstackApplication />} />
+              <Route
+                path="fullstack-application"
+                element={<FullstackApplication />}
+              />
             </Route>
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
       </Content>
-      <Footer>
-        <Suggestion />
-      </Footer>
+      <Footer>© {new Date().getFullYear()} Dang Khoi Nguyen</Footer>
     </Layout>
   );
 }

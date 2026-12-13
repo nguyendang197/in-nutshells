@@ -6,18 +6,11 @@ const Suggestion = () => {
   return (
     <>
       <div className="container --suggestion">
-        <Flex vertical gap="medium" align="center">
-          <Text>
-            <div>
-              Having your own "in a nutshell" conclusions from your profession?
-            </div>
-            <div>Please write to me so that we can together add them here:</div>
-          </Text>
-          <Form
-            style={{ display: "flex", flexDirection: "column", width: 500 }}
-          >
+        <Flex vertical gap="medium">
+          <Text>Please write to me so that we can together add them here:</Text>
+          <Form style={{ display: "flex", flexDirection: "column" }}>
             <Form.Item>
-              <TextArea rows={5} />
+              <TextArea rows={15} />
             </Form.Item>
             <Button type="primary">Submit</Button>
           </Form>

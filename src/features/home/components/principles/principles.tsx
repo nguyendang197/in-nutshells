@@ -1,4 +1,6 @@
-import { Card, Flex, Space, Tag } from "antd";
+import { Button, Card, Flex, Modal, Space, Tag } from "antd";
+import { Suggestion } from "../../../../common/components/suggestion/suggestion";
+import { useState } from "react";
 
 const Principles = () => {
   const principles: string[] = [
@@ -9,10 +11,27 @@ const Principles = () => {
     "Connecting the truths logically while keeping them short",
   ];
 
+  const [isEmailModalOpen, setIsEmailModalOpen] = useState<boolean>(false);
+
+  const showEmailModal = () => {
+    setIsEmailModalOpen(true);
+  };
+
+  const hideEmailModal = () => {
+    setIsEmailModalOpen(false);
+  };
+
   return (
     <>
       <Space vertical size={16}>
-        <Card title="Principles">
+        <Card
+          title="Principles"
+          extra={
+            <Button type="primary" onClick={showEmailModal}>
+              Having your own "in a nutshell" from your profession?
+            </Button>
+          }
+        >
           <Flex gap="medium">
             {principles.map((principle: string, index: number) => {
               return (
@@ -24,6 +43,16 @@ const Principles = () => {
           </Flex>
         </Card>
       </Space>
+
+      <Modal
+        title={'Having your own "in a nutshell" from your profession?'}
+        closable={{ "aria-label": "Close button" }}
+        open={isEmailModalOpen}
+        onCancel={hideEmailModal}
+        footer={null}
+      >
+        <Suggestion />
+      </Modal>
     </>
   );
 };
