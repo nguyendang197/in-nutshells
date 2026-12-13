@@ -7,7 +7,10 @@ const Suggestion = () => {
     <>
       <div className="container --suggestion">
         <Flex vertical gap="medium">
-          <Text>Please write to me so that we can together add them here:</Text>
+          <Text>
+            From your profession or living, all is OK. Please write to me so
+            that we can together add them here:
+          </Text>
           <Form style={{ display: "flex", flexDirection: "column" }}>
             <Form.Item>
               <TextArea rows={15} />
