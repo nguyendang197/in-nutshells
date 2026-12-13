@@ -3,25 +3,34 @@ import "./App.scss";
 import { Navbar } from "./common/components/navbar/navbar";
 import { Home } from "./features/home/components/home";
 import { Learning } from "./features/learning/components/learning";
+import { EmotionalPeace } from "./features/emotional-peace/components/emotional-peace";
 import { Suggestion } from "./common/components/suggestion/suggestion";
 import { NotFound } from "./features/not-found/components/not-found";
+import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
 
 function App() {
   return (
-    <>
-      <Navbar />
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Navigate to="home" />} />
-          <Route path="home" element={<Home />}>
-            <Route index element={<Navigate to="learning" />} />
-            <Route path="learning" element={<Learning />} />
-          </Route>
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-      <Suggestion />
-    </>
+    <Layout>
+      <Header>
+        <Navbar />
+      </Header>
+      <Content style={{ padding: "30px 50px" }}>
+        <BrowserRouter>
+          <Routes>
+            <Route path="/" element={<Navigate to="home" />} />
+            <Route path="home" element={<Home />}>
+              <Route index element={<Navigate to="learning" />} />
+              <Route path="learning" element={<Learning />} />
+              <Route path="emotional-peace" element={<EmotionalPeace />} />
+            </Route>
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </BrowserRouter>
+      </Content>
+      <Footer>
+        <Suggestion />
+      </Footer>
+    </Layout>
   );
 }
 

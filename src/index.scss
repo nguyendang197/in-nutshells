@@ -2,4 +2,19 @@
 @use "./common/components/suggestion/suggestion.scss";
 @use "./features/home/components/home.scss";
 @use "./features/learning/components/learning.scss";
+@use "./features/emotional-peace/components/emotional-peace.scss";
 @use "./features/not-found/components/not-found.scss";
+
+html {
+  height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+body,
+#root,
+.ant-layout {
+  height: 100%;
+}

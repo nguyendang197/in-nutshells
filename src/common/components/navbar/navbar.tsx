@@ -1,16 +1,17 @@
+import { Button, Col, Row } from "antd";
+
 const Navbar = () => {
   return (
     <>
-      <div className="navbar-container">
-        <div></div>
-        <div className="title-container">
-          <div>In Nutshells</div>
-          <div>Helping people know where to look since 2026</div>
-        </div>
-        <div className="action-container">
-          <button>About Me</button>
-        </div>
-      </div>
+      <Row>
+        <Col span={8}></Col>
+        <Col span={8}>
+          <img src="" />
+        </Col>
+        <Col span={8} style={{display: "flex", alignItems: "center", justifyContent: "end"}}>
+          <Button type="primary">About Me</Button>
+        </Col>
+      </Row>
     </>
   );
 };
