@@ -7,6 +7,7 @@ import { EmotionalPeace } from "./features/emotional-peace/components/emotional-
 import { FullstackApplication } from "./features/fullstack-application/components/fullstack-application";
 import { NotFound } from "./features/not-found/components/not-found";
 import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
+import { FormingRelationship } from "./features/forming-relationship/components/forming-relationship";
 
 function App() {
   return (
@@ -23,6 +24,10 @@ function App() {
             <Route path="home" element={<Home />}>
               <Route index element={<Navigate to="learning" />} />
               <Route path="learning" element={<Learning />} />
+              <Route
+                path="forming-relationship"
+                element={<FormingRelationship />}
+              />
               <Route path="emotional-peace" element={<EmotionalPeace />} />
               <Route
                 path="fullstack-application"
