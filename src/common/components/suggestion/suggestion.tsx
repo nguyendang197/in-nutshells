@@ -1,7 +1,7 @@
 const Suggestion = () => {
   return (
     <>
-      <div className="container">
+      <div className="container --suggestion">
         <div>
           Have your own "in a nutshell" conclusions from your profession?
         </div>

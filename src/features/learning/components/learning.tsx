@@ -1,6 +1,6 @@
 const Learning = () => {
   return <>
-    <div className="container">
+    <div className="container --learning">
       <ol>
         <li>Never rely on a single source for learning something</li>
         <li>An individual always lacks something</li>
