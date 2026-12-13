@@ -1,8 +1,21 @@
+import { Button, Result } from "antd";
+import { useNavigate } from "react-router";
+
 const NotFound = () => {
+  const navigate = useNavigate();
+
   return (
     <>
-      <h1>404</h1>
-      <h2>Not found</h2>
+      <Result
+        status="404"
+        title="404"
+        subTitle="This page does not exist. My sincere apology."
+        extra={
+          <Button type="primary" onClick={() => navigate("/")}>
+            Home
+          </Button>
+        }
+      />
     </>
   );
 };
