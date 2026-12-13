@@ -3,6 +3,7 @@ import { Principles } from "./principles/principles";
 import { Flex, Tabs } from "antd";
 import { Learning } from "../../learning/components/learning";
 import { EmotionalPeace } from "../../emotional-peace/components/emotional-peace";
+import { FullstackApplication } from "../../fullstack-application/components/fullstack-application";
 
 const items = [
   {
@@ -14,6 +15,11 @@ const items = [
     key: "2",
     label: "Emotional Peace",
     children: <EmotionalPeace />,
+  },
+  {
+    key: "3",
+    label: "Fullstack Application",
+    children: <FullstackApplication />,
   },
 ];
 
