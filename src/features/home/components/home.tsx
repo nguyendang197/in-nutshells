@@ -1,37 +1,48 @@
-import { Outlet } from "react-router";
+import { Outlet, useLocation, useNavigate } from "react-router";
 import { Principles } from "./principles/principles";
-import { Flex, Tabs } from "antd";
-import { Learning } from "../../learning/components/learning";
-import { EmotionalPeace } from "../../emotional-peace/components/emotional-peace";
-import { FullstackApplication } from "../../fullstack-application/components/fullstack-application";
+import { Flex, Segmented } from "antd";
 
-const items = [
+interface SegmentedOption {
+  label: string;
+  value: string;
+}
+
+const options: SegmentedOption[] = [
   {
-    key: "1",
     label: "Learning",
-    children: <Learning />,
+    value: "/home/learning",
   },
   {
-    key: "2",
     label: "Emotional Peace",
-    children: <EmotionalPeace />,
+    value: "/home/emotional-peace",
   },
   {
-    key: "3",
     label: "Fullstack Application",
-    children: <FullstackApplication />,
+    value: "/home/fullstack-application",
   },
 ];
 
 const Home = () => {
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const navigateTo = (link: string) => {
+    navigate(link);
+  };
+
   return (
     <>
       <div className="container --home">
         <div className="content-container">
           <Flex gap="large" vertical>
             <Principles />
-            <Tabs defaultActiveKey="1" type="card" size="large" items={items} />
-            {/* <Outlet /> */}
+            <Segmented<string>
+              size="large"
+              options={options}
+              defaultValue={location.pathname}
+              onChange={(value: string) => navigateTo(value)}
+            />
+            <Outlet />
           </Flex>
         </div>
       </div>
