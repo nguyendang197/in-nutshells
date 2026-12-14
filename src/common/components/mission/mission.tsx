@@ -38,6 +38,11 @@ const Mission = () => {
               People who didn't know the full picture of trading but still
               shared so many hard-to-understand things.
             </li>
+            <li>
+              As you can see, nothing was the truth in this. How could I learn
+              and succeed in trading if the reality of real trading was so
+              clouded?
+            </li>
           </ul>
         </Text>
         <Text>

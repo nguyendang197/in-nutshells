@@ -1,7 +1,10 @@
 import { Outlet, useLocation, useNavigate } from "react-router";
-import { Card, Flex, Segmented } from "antd";
+import { Button, Card, Flex, Modal, Segmented } from "antd";
 import { Principles } from "./principles/principles";
 import { NextSteps } from "./next-steps/next-steps";
+import { useState } from "react";
+import { Suggestion } from "../../../common/components/suggestion/suggestion";
+import { SendOutlined } from "@ant-design/icons";
 
 interface SegmentedOption {
   label: string;
@@ -39,6 +42,15 @@ const Home = () => {
   const location = useLocation();
   const navigate = useNavigate();
 
+  // Suggestion's properties
+  const [isSuggestionOpen, setIsSuggestionlOpen] = useState<boolean>(false);
+  const showSuggestion = () => {
+    setIsSuggestionlOpen(true);
+  };
+  const hideSuggestion = () => {
+    setIsSuggestionlOpen(false);
+  };
+
   const navigateTo = (link: string) => {
     navigate(link);
   };
@@ -50,13 +62,26 @@ const Home = () => {
           <Flex gap="large" vertical>
             <Principles />
             <div className="in-nutshells-container">
-              <Segmented<string>
-                size="large"
-                options={options}
-                defaultValue={location.pathname}
-                onChange={(value: string) => navigateTo(value)}
-              />
-              <Card>
+              <Card
+                className="route-card"
+                title={
+                  <Segmented<string>
+                    size="large"
+                    options={options}
+                    defaultValue={location.pathname}
+                    onChange={(value: string) => navigateTo(value)}
+                  />
+                }
+                extra={
+                  <Button
+                    type="primary"
+                    icon={<SendOutlined />}
+                    onClick={showSuggestion}
+                  >
+                    Having your own "in a nutshell"?
+                  </Button>
+                }
+              >
                 <Outlet />
               </Card>
             </div>
@@ -64,6 +89,20 @@ const Home = () => {
           </Flex>
         </div>
       </div>
+
+      {/* Suggestion modal */}
+      <Modal
+        title={'Having your own "in a nutshell"?'}
+        closable={{ "aria-label": "Close button" }}
+        centered
+        width="40vw"
+        mask={{ closable: false }}
+        open={isSuggestionOpen}
+        onCancel={hideSuggestion}
+        footer={null}
+      >
+        <Suggestion />
+      </Modal>
     </>
   );
 };

@@ -1,15 +1,15 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router";
 import "./App.scss";
+import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
 import { Navbar } from "./common/components/navbar/navbar";
 import { Home } from "./features/home/components/home";
 import { SocialImpact } from "./features/social-impact/components/social-impact";
 import { Learning } from "./features/learning/components/learning";
-import { NotFound } from "./features/not-found/components/not-found";
-import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
 import { BeingAtPeace } from "./features/being-at-peace/components/being-at-peace";
 import { HumanConnection } from "./features/human-connection/components/human-connection";
 import { RealRelationship } from "./features/real-relationship/components/real-relationship";
 import { Teamwork } from "./features/teamwork/components/teamwork";
+import { NotFound } from "./features/not-found/components/not-found";
 
 function App() {
   return (
