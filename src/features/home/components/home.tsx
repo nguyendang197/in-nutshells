@@ -20,14 +20,10 @@ const options: SegmentedOption[] = [
     label: "Teamwork",
     value: "/home/teamwork",
   },
-  {
-    label: "Emotional Peace",
-    value: "/home/emotional-peace",
-  },
-  {
-    label: "Fullstack Application",
-    value: "/home/fullstack-application",
-  },
+  // {
+  //   label: "Emotional Vulnerability",
+  //   value: "/home/emotional-vulnerability",
+  // },
 ];
 
 const Home = () => {
