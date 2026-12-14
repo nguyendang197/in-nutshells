@@ -10,6 +10,7 @@ import {
   Tooltip,
 } from "antd";
 import {
+  ArrowRightOutlined,
   BulbOutlined,
   CoffeeOutlined,
   GithubFilled,
@@ -102,7 +103,11 @@ const Navbar = () => {
         open={isMissionOpen}
         onCancel={hideMission}
         footer={[
-          <Button type="primary" onClick={hideMission}>
+          <Button
+            type="primary"
+            style={{ width: "100%" }}
+            onClick={hideMission}
+          >
             Close
           </Button>,
         ]}
@@ -113,6 +118,7 @@ const Navbar = () => {
       <Drawer
         title="About me"
         size={960}
+        closable={{ placement: "end" }}
         open={isAboutOpen}
         onClose={hideAbout}
       >
@@ -134,10 +140,7 @@ const Navbar = () => {
                   My profile
                 </Button>
               </Tooltip>
-              <Tooltip
-                placement="top"
-                title="I know it. You know it, too."
-              >
+              <Tooltip placement="top" title="I know it. You know it, too.">
                 <Button
                   icon={<GithubFilled />}
                   href="https://github.com/nguyendang197"
@@ -147,10 +150,7 @@ const Navbar = () => {
                   GitHub
                 </Button>
               </Tooltip>
-              <Tooltip
-                placement="top"
-                title="My only primary social networks after many years!"
-              >
+              <Tooltip placement="top" title="How I got back to socialising.">
                 <Button
                   icon={<LinkedinFilled />}
                   href="https://www.linkedin.com/in/nguyendang197/"
@@ -170,7 +170,9 @@ const Navbar = () => {
                   Thank you for using the application.
                 </Text>
                 <Text style={carouselTextStyle}>
-                  I hope it helps you in various aspects of yours.
+                  I hope it helps you in various aspects of your own living.
+                  <span style={{ margin: "0 30px" }}></span>
+                  <ArrowRightOutlined />
                 </Text>
               </div>
             </div>
@@ -190,8 +192,8 @@ const Navbar = () => {
                   Let us connect, but not in any traditional kind of way.
                 </Text>
                 <Text style={carouselTextStyle}>
-                  How about we help with each other's obstacles so both sides
-                  can be at peace?
+                  How about we help with each other's obstacles to mutually be
+                  at peace?
                 </Text>
               </div>
             </div>

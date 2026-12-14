@@ -1,4 +1,10 @@
-import { Card, Flex, Space, Steps, type StepsProps } from "antd";
+import {
+  Collapse,
+  Space,
+  Steps,
+  type CollapseProps,
+  type StepsProps,
+} from "antd";
 import { useState } from "react";
 
 const Principles = () => {
@@ -23,7 +29,8 @@ const Principles = () => {
       },
       {
         title: "Step 3",
-        content: "Going back to the beginning if no truth is found",
+        content:
+          "Going back to the beginning if the answers simply don't make me FEEL at peace",
       },
       {
         title: "Step 4",
@@ -37,14 +44,22 @@ const Principles = () => {
     ],
   };
 
+  const items: CollapseProps["items"] = [
+    {
+      key: "1",
+      label: "Curious about how I made them shorter than a book?",
+      children: <Steps {...principles} />,
+    },
+  ];
+
   return (
     <>
       <Space vertical size={16}>
-        <Card title="Principles - How the content is made">
-          <Flex gap="medium">
-            <Steps {...principles} />
-          </Flex>
-        </Card>
+        <Collapse
+          expandIcon={() => <div></div>}
+          items={items}
+          defaultActiveKey={["1"]}
+        />
       </Space>
     </>
   );

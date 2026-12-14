@@ -1,0 +1,16 @@
+.layout-content {
+  width: 100%;
+}
+
+.layout-content.--footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  .icon {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+  }
+}
