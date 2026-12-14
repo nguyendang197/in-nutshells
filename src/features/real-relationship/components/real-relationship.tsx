@@ -1,4 +1,4 @@
-const FormingRelationship = () => {
+const RealRelationship = () => {
   return (
     <>
       <div className="container --forming-relationship">
@@ -24,4 +24,4 @@ const FormingRelationship = () => {
   );
 };
 
-export { FormingRelationship };
+export { RealRelationship };

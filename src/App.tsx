@@ -5,8 +5,8 @@ import { Home } from "./features/home/components/home";
 import { Learning } from "./features/learning/components/learning";
 import { NotFound } from "./features/not-found/components/not-found";
 import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
-import { FormingRelationship } from "./features/forming-relationship/components/forming-relationship";
 import { BeingAtPeace } from "./features/being-at-peace/components/being-at-peace";
+import { RealRelationship } from "./features/real-relationship/components/real-relationship";
 import { Teamwork } from "./features/teamwork/components/teamwork";
 
 function App() {
@@ -24,11 +24,8 @@ function App() {
             <Route path="home" element={<Home />}>
               <Route index element={<Navigate to="learning" />} />
               <Route path="learning" element={<Learning />} />
-              <Route
-                path="forming-relationship"
-                element={<FormingRelationship />}
-              />
               <Route path="being-at-peace" element={<BeingAtPeace />} />
+              <Route path="real-relationship" element={<RealRelationship />} />
               <Route path="teamwork" element={<Teamwork />} />
             </Route>
             <Route path="*" element={<NotFound />} />
