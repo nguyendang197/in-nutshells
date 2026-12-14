@@ -1,32 +1,35 @@
-# React + TypeScript + Vite
+# In Nutshells
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+[![MIT License]]()
+[![React Vite CI]]()
 
-Currently, two official plugins are available:
+Helping people know where to look since 2026.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Introduction
 
-## React Compiler
+The purpose of this web application is to help people know where to look in a simple, shortened and logical form.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+In a world where differences collide and filled with uncertainty for a lot of folks, we all need the right kind of knowledge.
 
-## Expanding the Oxlint configuration
+Unfortunately, that is where education and teaching in modern civilisation fails. Instead of finding the exact truth and going from there upwards, education is filled with disorganised and convoluted theories and it is the learners who are struggling to piece them together.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+It needs to start from a root cause from the bottom level. The root cause is always the truth.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+The truth is simple yet understandably powerful.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Features
+
+- Viewing all problems and answers in their short forms, or things in a nutshell.
+- Ability to suggest new "in a nutshell" ideas.
+
+## Contributing
+
+Contributions are welcome:
+
+1. Clone this repository.
+2. Create your own branch: `git checkout -b my-branch`
+3. Run `npm run dev`
+4. Make and test your changes.
+5. Push them and create a pull request.
+
+Thank you.
