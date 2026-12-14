@@ -16,15 +16,15 @@ const options: SegmentedOption[] = [
   {
     label: "Forming a Real Relationship",
     value: "/home/forming-relationship",
+  {
+    label: "Being at Peace",
+    value: "/home/being-at-peace",
+  },
   },
   {
     label: "Teamwork",
     value: "/home/teamwork",
   },
-  // {
-  //   label: "Emotional Vulnerability",
-  //   value: "/home/emotional-vulnerability",
-  // },
 ];
 
 const Home = () => {

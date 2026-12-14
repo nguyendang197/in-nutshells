@@ -3,10 +3,10 @@ import "./App.scss";
 import { Navbar } from "./common/components/navbar/navbar";
 import { Home } from "./features/home/components/home";
 import { Learning } from "./features/learning/components/learning";
-import { EmotionalPeace } from "./features/emotional-vulnerability/components/emotional-vulnerability";
 import { NotFound } from "./features/not-found/components/not-found";
 import Layout, { Content, Footer, Header } from "antd/es/layout/layout";
 import { FormingRelationship } from "./features/forming-relationship/components/forming-relationship";
+import { BeingAtPeace } from "./features/being-at-peace/components/being-at-peace";
 import { Teamwork } from "./features/teamwork/components/teamwork";
 
 function App() {
@@ -28,8 +28,8 @@ function App() {
                 path="forming-relationship"
                 element={<FormingRelationship />}
               />
+              <Route path="being-at-peace" element={<BeingAtPeace />} />
               <Route path="teamwork" element={<Teamwork />} />
-              <Route path="emotional-peace" element={<EmotionalPeace />} />
             </Route>
             <Route path="*" element={<NotFound />} />
           </Routes>
