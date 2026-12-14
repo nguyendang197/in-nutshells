@@ -24,3 +24,13 @@ body,
 .ant-layout {
   height: 100%;
 }
+
+.ant-modal-container {
+  .ant-modal-header {
+    margin-bottom: 20px;
+  }
+
+  .ant-modal-footer {
+    margin-top: 20px;
+  }
+}
