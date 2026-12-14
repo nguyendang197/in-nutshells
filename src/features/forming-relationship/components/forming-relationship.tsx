@@ -9,11 +9,11 @@ const FormingRelationship = () => {
           </li>
           <li>Do they call you out when you engage in bad habits?</li>
           <li>
-            If the answer to both is no, then that is not a real relationship
+            If the answer to both is no, then that is not a real relationship.
           </li>
           <li>
             All good things help you remove obstacles so that you can keep going
-            with ease
+            with ease.
           </li>
         </ol>
       </div>
