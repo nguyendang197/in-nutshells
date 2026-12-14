@@ -101,17 +101,6 @@ const Navbar = () => {
             <div>
               <div style={carouselStyle}>
                 <Text style={carouselTextStyle}>
-                  I hope you know something about me from this application.
-                </Text>
-                <Text style={carouselTextStyle}>
-                  Please feel free to check out my profile if you want to know
-                  more.
-                </Text>
-              </div>
-            </div>
-            <div>
-              <div style={carouselStyle}>
-                <Text style={carouselTextStyle}>
                   Would you like to continue this chain of human connection?
                 </Text>
                 <Text style={carouselTextStyle}>
