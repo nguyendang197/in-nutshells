@@ -1,5 +1,5 @@
 import { Outlet, useLocation, useNavigate } from "react-router";
-import { Flex, Segmented } from "antd";
+import { Card, Flex, Segmented } from "antd";
 import { Principles } from "./principles/principles";
 import { NextSteps } from "./next-steps/next-steps";
 
@@ -47,7 +47,9 @@ const Home = () => {
               defaultValue={location.pathname}
               onChange={(value: string) => navigateTo(value)}
             />
-            <Outlet />
+            <Card>
+              <Outlet />
+            </Card>
             <NextSteps />
           </Flex>
         </div>

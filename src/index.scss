@@ -11,18 +11,8 @@
   src: url("./assets/fonts/baltime/Baltime.ttf");
 }
 
-html {
-  height: 100vh;
-}
-
 body {
   margin: 0;
-}
-
-body,
-#root,
-.ant-layout {
-  height: 100%;
 }
 
 .ant-modal-container {
