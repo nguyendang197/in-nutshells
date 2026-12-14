@@ -41,15 +41,17 @@ const Home = () => {
         <div className="content-container">
           <Flex gap="large" vertical>
             <Principles />
-            <Segmented<string>
-              size="large"
-              options={options}
-              defaultValue={location.pathname}
-              onChange={(value: string) => navigateTo(value)}
-            />
-            <Card>
-              <Outlet />
-            </Card>
+            <div className="in-nutshells-container">
+              <Segmented<string>
+                size="large"
+                options={options}
+                defaultValue={location.pathname}
+                onChange={(value: string) => navigateTo(value)}
+              />
+              <Card>
+                <Outlet />
+              </Card>
+            </div>
             <NextSteps />
           </Flex>
         </div>
