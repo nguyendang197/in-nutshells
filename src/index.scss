@@ -15,12 +15,44 @@ body {
   margin: 0;
 }
 
+.ant-card {
+  .ant-card-head {
+    .ant-card-head-wrapper {
+      .ant-card-head-title {
+        font-family: "Baltime";
+        font-size: 1.5em;
+      }
+    }
+  }
+}
+
 .ant-modal-container {
   .ant-modal-header {
     margin-bottom: 20px;
+
+    .ant-modal-title {
+      font-family: "Baltime";
+      font-size: 2em;
+    }
   }
 
   .ant-modal-footer {
     margin-top: 20px;
+  }
+}
+
+.ant-drawer {
+  .ant-drawer-content-wrapper {
+    .ant-drawer-section {
+      .ant-drawer-header {
+        .ant-drawer-header-title {
+          .ant-drawer-title {
+            font-family: "Baltime";
+            font-size: 2em;
+            margin-left: 20px;
+          }
+        }
+      }
+    }
   }
 }
