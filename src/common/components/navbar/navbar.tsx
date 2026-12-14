@@ -21,7 +21,7 @@ const Navbar = () => {
             justifyContent: "end",
           }}
         >
-          <Button type="primary">About Me</Button>
+          <Button type="primary">About me</Button>
         </Col>
       </Row>
     </>
