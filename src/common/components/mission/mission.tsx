@@ -23,7 +23,7 @@ const Mission = () => {
         <Text>The truth is simple yet understandably powerful.</Text>
         <Text>
           During my journey of learning to trade Forex after quitting
-          programming working in January 2025, what made me shocked were:
+          programming working in January 2025, what surprised me were:
         </Text>
         <Text>
           <ul>
