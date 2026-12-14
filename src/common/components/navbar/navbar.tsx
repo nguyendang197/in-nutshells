@@ -19,12 +19,8 @@ const Navbar = () => {
             display: "flex",
             alignItems: "center",
             justifyContent: "end",
-            gap: "10px",
           }}
         >
-          <Button type="primary" danger>
-            Why This App?
-          </Button>
           <Button type="primary">About Me</Button>
         </Col>
       </Row>

@@ -27,9 +27,22 @@ const Principles = () => {
         <Card
           title="Principles"
           extra={
-            <Button type="primary" onClick={showEmailModal}>
-              Having your own "in a nutshell"?
-            </Button>
+            <div
+              className="actions"
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "10px",
+              }}
+            >
+              <Button type="primary" danger>
+                Why This App?
+              </Button>
+              <Button type="primary" onClick={showEmailModal}>
+                Having your own "in a nutshell"?
+              </Button>
+            </div>
           }
         >
           <Flex gap="medium">
