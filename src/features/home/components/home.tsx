@@ -10,13 +10,20 @@ interface SegmentedOption {
 
 const options: SegmentedOption[] = [
   {
-    label: "Learning",
+    label: "Making a Social Impact",
     value: "/home",
   },
   {
+    label: "Learning",
+    value: "/home/learning",
+  },
   {
     label: "Being at Peace",
     value: "/home/being-at-peace",
+  },
+  {
+    label: "Human Connection",
+    value: "/home/human-connection",
   },
   {
     label: "Real Relationship",
