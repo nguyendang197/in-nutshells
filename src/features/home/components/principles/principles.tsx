@@ -37,7 +37,7 @@ const Principles = () => {
               }}
             >
               <Button type="primary" danger>
-                Why This App?
+                Why this app?
               </Button>
               <Button type="primary" onClick={showEmailModal}>
                 Having your own "in a nutshell"?
