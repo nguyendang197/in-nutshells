@@ -1,6 +1,7 @@
 import { Outlet, useLocation, useNavigate } from "react-router";
-import { Principles } from "./principles/principles";
 import { Flex, Segmented } from "antd";
+import { Principles } from "./principles/principles";
+import { NextSteps } from "./next-steps/next-steps";
 
 interface SegmentedOption {
   label: string;
@@ -47,6 +48,7 @@ const Home = () => {
               onChange={(value: string) => navigateTo(value)}
             />
             <Outlet />
+            <NextSteps />
           </Flex>
         </div>
       </div>
