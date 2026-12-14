@@ -4,7 +4,7 @@ import Text from "antd/es/typography/Text";
 const NextSteps = () => {
   return (
     <>
-      <Card title="You have the truth from the bottom level">
+      <Card title="You now have the truth from the bottom level">
         <Flex vertical>
           <Text>
             Now ask questions that come up from reading my "in nutshells" to
