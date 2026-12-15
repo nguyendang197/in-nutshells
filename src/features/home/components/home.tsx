@@ -1,6 +1,10 @@
 import { Outlet, useLocation, useNavigate } from "react-router";
+import { Button, Card, Flex, Modal, Segmented } from "antd";
 import { Principles } from "./principles/principles";
-import { Flex, Segmented } from "antd";
+import { NextSteps } from "./next-steps/next-steps";
+import { useState } from "react";
+import { Suggestion } from "../../../common/components/suggestion/suggestion";
+import { SendOutlined } from "@ant-design/icons";
 
 interface SegmentedOption {
   label: string;
@@ -9,30 +13,43 @@ interface SegmentedOption {
 
 const options: SegmentedOption[] = [
   {
-    label: "Learning",
+    label: "Making a Social Impact",
     value: "/home",
   },
   {
-    label: "Forming a Real Relationship",
-    value: "/home/forming-relationship",
+    label: "Learning",
+    value: "/home/learning",
+  },
+  {
+    label: "Being at Peace",
+    value: "/home/being-at-peace",
+  },
+  {
+    label: "Human Connection",
+    value: "/home/human-connection",
+  },
+  {
+    label: "Real Relationship",
+    value: "/home/real-relationship",
   },
   {
     label: "Teamwork",
     value: "/home/teamwork",
-  },
-  {
-    label: "Emotional Peace",
-    value: "/home/emotional-peace",
-  },
-  {
-    label: "Fullstack Application",
-    value: "/home/fullstack-application",
   },
 ];
 
 const Home = () => {
   const location = useLocation();
   const navigate = useNavigate();
+
+  // Suggestion's properties
+  const [isSuggestionOpen, setIsSuggestionlOpen] = useState<boolean>(false);
+  const showSuggestion = () => {
+    setIsSuggestionlOpen(true);
+  };
+  const hideSuggestion = () => {
+    setIsSuggestionlOpen(false);
+  };
 
   const navigateTo = (link: string) => {
     navigate(link);
@@ -44,16 +61,48 @@ const Home = () => {
         <div className="content-container">
           <Flex gap="large" vertical>
             <Principles />
-            <Segmented<string>
-              size="large"
-              options={options}
-              defaultValue={location.pathname}
-              onChange={(value: string) => navigateTo(value)}
-            />
-            <Outlet />
+            <div className="in-nutshells-container">
+              <Card
+                className="route-card"
+                title={
+                  <Segmented<string>
+                    size="large"
+                    options={options}
+                    defaultValue={location.pathname}
+                    onChange={(value: string) => navigateTo(value)}
+                  />
+                }
+                extra={
+                  <Button
+                    type="primary"
+                    icon={<SendOutlined />}
+                    onClick={showSuggestion}
+                  >
+                    Having your own "in a nutshell"?
+                  </Button>
+                }
+              >
+                <Outlet />
+              </Card>
+            </div>
+            <NextSteps />
           </Flex>
         </div>
       </div>
+
+      {/* Suggestion modal */}
+      <Modal
+        title={'Having your own "in a nutshell"?'}
+        closable={{ "aria-label": "Close button" }}
+        centered
+        width="40vw"
+        mask={{ closable: false }}
+        open={isSuggestionOpen}
+        onCancel={hideSuggestion}
+        footer={null}
+      >
+        <Suggestion />
+      </Modal>
     </>
   );
 };

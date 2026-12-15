@@ -1,25 +1,37 @@
+import Title from "antd/es/typography/Title";
+import Text from "antd/es/typography/Text";
+
 const Teamwork = () => {
   return (
     <>
       <div className="container --teamwork">
-        <h2>What makes a good team?</h2>
+        <Title level={4}>What makes a good team?</Title>
         <div>Where differences can coexist:</div>
-        <ul>
-          <li>Strength variety without the hindrance of cultural fitness is the key.</li>
-        </ul>
+        <Text>
+          <ul>
+            <li>
+              Strength variety without the hindrance of cultural fitness is the
+              key.
+            </li>
+          </ul>
+        </Text>
         <div>Where emotional vulnerability thrives:</div>
-        <ul>
-          <li>
-            Can an employee vent and cry in front of a team leader with ease?
-          </li>
-        </ul>
+        <Text>
+          <ul>
+            <li>
+              Can an employee vent and cry in front of a team leader with ease?
+            </li>
+          </ul>
+        </Text>
         <div>The weakest link in a human system is humans themselves:</div>
-        <ul>
-          <li>
-            Different kinds of strength are flexibility in different setbacks.
-          </li>
-          <li>Someone with trapped emotions cannot live and work well.</li>
-        </ul>
+        <Text>
+          <ul>
+            <li>
+              Different kinds of strength are flexibility in different setbacks.
+            </li>
+            <li>Someone with trapped emotions cannot live and work well.</li>
+          </ul>
+        </Text>
       </div>
     </>
   );

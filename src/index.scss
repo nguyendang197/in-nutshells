@@ -1,11 +1,11 @@
 @use "./common/components/navbar/navbar.scss";
-@use "./common/components/suggestion/suggestion.scss";
 @use "./features/home/components/home.scss";
+@use "./features/social-impact/components/social-impact.scss";
 @use "./features/learning/components/learning.scss";
-@use "./features/forming-relationship/components/forming-relationship.scss";
+@use "./features/being-at-peace/components/being-at-peace.scss";
+@use "./features/human-connection/components/human-connection.scss";
+@use "./features/real-relationship/components/real-relationship.scss";
 @use "./features/teamwork/components/teamwork.scss";
-@use "./features/emotional-peace/components/emotional-peace.scss";
-@use "./features/fullstack-application/components/fullstack-application.scss";
 @use "./features/not-found/components/not-found.scss";
 
 @font-face {
@@ -13,16 +13,78 @@
   src: url("./assets/fonts/baltime/Baltime.ttf");
 }
 
-html {
-  height: 100vh;
-}
-
 body {
   margin: 0;
 }
 
-body,
-#root,
-.ant-layout {
-  height: 100%;
+.ant-layout-header > .ant-row,
+.ant-layout-content > .ant-row,
+.ant-layout-footer > .ant-row {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1400px;
+}
+
+.ant-divider {
+  margin: 5px 0;
+}
+
+.ant-card {
+  .ant-card-head {
+    .ant-card-head-wrapper {
+      .ant-card-head-title {
+        font-family: "Baltime";
+        font-size: 1.5em;
+        font-weight: normal;
+      }
+    }
+  }
+}
+
+.ant-space {
+  .ant-space-item {
+    .ant-collapse {
+      .ant-collapse-item {
+        .ant-collapse-header {
+          .ant-collapse-title {
+            font-family: "Baltime";
+            font-size: 1.5em;
+            font-weight: normal;
+          }
+        }
+      }
+    }
+  }
+}
+
+.ant-modal-container {
+  .ant-modal-header {
+    margin-bottom: 20px;
+
+    .ant-modal-title {
+      font-family: "Baltime";
+      font-size: 2em;
+      font-weight: normal;
+    }
+  }
+
+  .ant-modal-footer {
+    margin-top: 20px;
+  }
+}
+
+.ant-drawer {
+  .ant-drawer-content-wrapper {
+    .ant-drawer-section {
+      .ant-drawer-header {
+        .ant-drawer-header-title {
+          .ant-drawer-title {
+            font-family: "Baltime";
+            font-size: 2em;
+            font-weight: normal;
+          }
+        }
+      }
+    }
+  }
 }

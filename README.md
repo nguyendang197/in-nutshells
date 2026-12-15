@@ -1,9 +1,10 @@
 # In Nutshells
 
-[![MIT License]]()
-[![React Vite CI]]()
+[![MIT License](https://img.shields.io/badge/license-MIT-brightgreen)](https://github.com/nguyendang197/in-nutshells/blob/master/LICENSE)
 
 Helping people know where to look since 2026.
+
+Live preview: [https://in-nutshells.onrender.com](https://in-nutshells.onrender.com)
 
 ## Introduction
 
