@@ -4,6 +4,8 @@
 
 Helping people know where to look since 2026.
 
+Live preview: [https://in-nutshells.onrender.com](https://in-nutshells.onrender.com)
+
 ## Introduction
 
 The purpose of this web application is to help people know where to look in a simple, shortened and logical form.
