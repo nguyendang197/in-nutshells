@@ -11,6 +11,7 @@ import { RealRelationship } from "./features/real-relationship/components/real-r
 import { Teamwork } from "./features/teamwork/components/teamwork";
 import { NotFound } from "./features/not-found/components/not-found";
 import { Divider, Row } from "antd";
+import favicon from "./assets/icons/favicon.svg";
 
 function App() {
   return (
@@ -59,7 +60,7 @@ function App() {
       <Footer style={{ padding: "25px 0" }}>
         <Row>
           <div className="layout-content --footer">
-            <img className="icon" src="/public/favicon.svg" />
+            <img className="icon" src={favicon} />
             <div>© {new Date().getFullYear()} Dang Khoi Nguyen</div>
           </div>
         </Row>
