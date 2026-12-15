@@ -10,7 +10,6 @@ import {
   Tooltip,
 } from "antd";
 import {
-  ArrowRightOutlined,
   BulbOutlined,
   CoffeeOutlined,
   GithubFilled,
@@ -171,8 +170,6 @@ const Navbar = () => {
                 </Text>
                 <Text style={carouselTextStyle}>
                   I hope it helps you in various aspects of your own living.
-                  <span style={{ margin: "0 30px" }}></span>
-                  <ArrowRightOutlined />
                 </Text>
               </div>
             </div>
