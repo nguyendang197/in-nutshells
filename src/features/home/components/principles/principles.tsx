@@ -21,25 +21,25 @@ const Principles = () => {
     items: [
       {
         title: "Step 1",
-        content: "Experiencing and asking questions to form the entire picture",
+        content: "Asking questions to get details to get key words",
       },
       {
         title: "Step 2",
-        content: "Finding truths in the answers",
+        content:
+          "Arranging the key words until they are logically connected",
       },
       {
         title: "Step 3",
         content:
-          "Going back to the beginning if the answers simply don't make me FEEL at peace",
+          "Going back to the beginning if there is still something to ask",
       },
       {
         title: "Step 4",
-        content:
-          "The cycle repeats until I FEEL at peace and have nothing else to ask",
+        content: "The cycle repeats until having nothing else to ask",
       },
       {
         title: "Step 5",
-        content: "Connecting the truths logically while keeping them short",
+        content: "The keys words interconnected are the full picture",
       },
     ],
   };
