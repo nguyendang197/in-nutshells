@@ -71,15 +71,15 @@ const Home = () => {
                     onChange={(value: string) => navigateTo(value)}
                   />
                 }
-                extra={
-                  <Button
-                    type="primary"
-                    icon={<SendOutlined />}
-                    onClick={showSuggestion}
-                  >
-                    Having your own "in a nutshell"?
-                  </Button>
-                }
+                // extra={
+                //   <Button
+                //     type="primary"
+                //     icon={<SendOutlined />}
+                //     onClick={showSuggestion}
+                //   >
+                //     Having your own "in a nutshell"?
+                //   </Button>
+                // }
               >
                 <Outlet />
               </Card>
