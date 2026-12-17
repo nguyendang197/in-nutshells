@@ -1,10 +1,7 @@
 import { Outlet, useLocation, useNavigate } from "react-router";
-import { Button, Card, Flex, Modal, Segmented } from "antd";
+import { Card, Flex, Segmented } from "antd";
 import { Principles } from "./principles/principles";
 import { NextSteps } from "./next-steps/next-steps";
-import { useState } from "react";
-import { Suggestion } from "../../../common/components/suggestion/suggestion";
-import { SendOutlined } from "@ant-design/icons";
 
 interface SegmentedOption {
   label: string;
@@ -43,13 +40,13 @@ const Home = () => {
   const navigate = useNavigate();
 
   // Suggestion's properties
-  const [isSuggestionOpen, setIsSuggestionlOpen] = useState<boolean>(false);
-  const showSuggestion = () => {
-    setIsSuggestionlOpen(true);
-  };
-  const hideSuggestion = () => {
-    setIsSuggestionlOpen(false);
-  };
+  // const [isSuggestionOpen, setIsSuggestionlOpen] = useState<boolean>(false);
+  // const showSuggestion = () => {
+  //   setIsSuggestionlOpen(true);
+  // };
+  // const hideSuggestion = () => {
+  //   setIsSuggestionlOpen(false);
+  // };
 
   const navigateTo = (link: string) => {
     navigate(link);
@@ -91,7 +88,7 @@ const Home = () => {
       </div>
 
       {/* Suggestion modal */}
-      <Modal
+      {/* <Modal
         title={'Having your own "in a nutshell"?'}
         closable={{ "aria-label": "Close button" }}
         centered
@@ -102,7 +99,7 @@ const Home = () => {
         footer={null}
       >
         <Suggestion />
-      </Modal>
+      </Modal> */}
     </>
   );
 };
