@@ -6,26 +6,24 @@ const Mission = () => {
     <>
       <Flex vertical gap="medium">
         <Text>
-          In a world where differences collide and filled with uncertainty for a
-          lot of folks, we all need the right kind of knowledge.
+          Small things still matter. This is a small project but its impact is
+          big.
         </Text>
-        <Text>
-          Unfortunately, that is where education and teaching in modern
-          civilisation fails. Instead of finding the exact truth and going from
-          there upwards, education is filled with disorganised and convoluted
-          theories and it is the learners who are struggling to piece them
-          together.
-        </Text>
-        <Text>
-          It needs to start from a root cause from the bottom level. The root
-          cause is always the truth.
-        </Text>
-        <Text>The truth is simple yet understandably powerful.</Text>
         <Divider></Divider>
         <Text>
-          During my journey of learning to trade Forex after quitting
-          programming working in January 2025, what surprised me were:
+          This app is a demonstration of how I think during working and living
+          so that other people can learn and apply to their own life.
         </Text>
+        <Text>
+          There is nothing grand and big in it. Small things can still have an
+          impact if one makes it a strong foundation to start something.
+        </Text>
+        <Divider></Divider>
+        <Text>
+          This way of thinking all started during my journey of learning to
+          trade Forex since 2025.
+        </Text>
+        <Text>During the endeavour, what surprised me were:</Text>
         <Text>
           <ul>
             <li>
@@ -39,23 +37,13 @@ const Mission = () => {
               People who didn't know the full picture of trading but still
               posted so many hard-to-understand things.
             </li>
-            <li>
-              As you can see, nothing was the truth in this. How could I learn
-              and succeed in trading if the reality of real trading was so
-              clouded?
-            </li>
           </ul>
         </Text>
         <Divider></Divider>
         <Text>
-          It took me a long time and failures in practical trading to conclude
-          that I needed to find the exact truth to why currency pairs and
-          exchange rates moved the way they did.
-        </Text>
-        <Text>
-          This then spread to making me research other aspects of humanity and
-          the world itself. I want to make things short and understandable while
-          still sticking to the truth and reality that I myself found.
+          By changing the way I understand things, I was able to summarise
+          complicated trading concepts into logical graphs with key simpler
+          ideas.
         </Text>
       </Flex>
     </>

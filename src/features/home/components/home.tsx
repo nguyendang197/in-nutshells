@@ -60,7 +60,6 @@ const Home = () => {
       <div className="container --home">
         <div className="content-container">
           <Flex gap="large" vertical>
-            <Principles />
             <div className="in-nutshells-container">
               <Card
                 className="route-card"
@@ -85,6 +84,7 @@ const Home = () => {
                 <Outlet />
               </Card>
             </div>
+            <Principles />
             <NextSteps />
           </Flex>
         </div>

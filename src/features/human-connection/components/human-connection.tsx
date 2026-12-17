@@ -25,6 +25,12 @@ const HumanConnection = () => {
               Real human connection is a cycle of removing personal obstacles
               from both sides.
             </li>
+            <li>
+              John: "Anything tough for you recently?"
+            </li>
+            <li>
+              Jill: "What are you struggling with?"
+            </li>
           </ul>
         </Text>
       </div>
